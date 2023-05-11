@@ -1,4 +1,4 @@
-# AI & Machine Learning Guide
+## AI & Machine Learning Guide
 
 This repository contains a comprehensive guide to various aspects of machine learning, including algorithms, techniques, evaluation, and deployment. It covers the essential concepts, tools, and best practices needed to understand, develop, and deploy machine learning models effectively.
 
