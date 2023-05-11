@@ -1,28 +1,28 @@
 ### Supervised Learning Algorithms
-- Linear Regression
-- Logistic Regression
-- Decision Trees
-- Random Forests
-- Support Vector Machines
-- K-Nearest Neighbors
-- Naive Bayes
+- [Linear Regression](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#linear-regression)
+- [Logistic Regression](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#logistic-regression)
+- [Decision Trees](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#decision-trees)
+- [Random Forests](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#random-forests)
+- [Support Vector Machines](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#support-vector-machines)
+- [K-Nearest Neighbors](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#k-nearest-neighbors)
+- [Naive Bayes](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#naive-bayes)
 
 ### Unsupervised Learning Algorithms
-- K-Means Clustering
-- Hierarchical Clustering
-- DBSCAN
-- Principal Component Analysis (PCA)
-- Independent Component Analysis (ICA)
-- t-Distributed Stochastic Neighbor Embedding (t-SNE)
+- [K-Means Clustering](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#k-means-clustering)
+- [Hierarchical Clustering](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#hierarchical-clustering)
+- [DBSCAN](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#dbscan)
+- [Principal Component Analysis (PCA)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#principal-component-analysis-pca)
+- [Independent Component Analysis (ICA)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#independent-component-analysis-ica)
+- [t-Distributed Stochastic Neighbor Embedding (t-SNE)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#t-distributed-stochastic-neighbor-embedding-t-sne)
 
 ### Deep Learning Algorithms
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- Recurrent Neural Networks (RNN)
-- Long Short-Term Memory (LSTM) Networks
-- Transformers
-- Autoencoders
-- Generative Adversarial Networks (GAN)
+- [Artificial Neural Networks (ANN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#artificial-neural-networks-ann)
+- [Convolutional Neural Networks (CNN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#convolutional-neural-networks-cnn)
+- [Recurrent Neural Networks (RNN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#recurrent-neural-networks-rnn)
+- [Long Short-Term Memory (LSTM) Networks](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#long-short-term-memory-lstm-networks)
+- [Transformers](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#transformers)
+- [Autoencoders](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#autoencoders)
+- [Generative Adversarial Networks (GAN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#generative-adversarial-networks-gan)
 
 ### Model Evaluation and Validation
 - Train-test split
