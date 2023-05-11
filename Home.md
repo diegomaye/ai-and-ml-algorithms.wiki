@@ -87,4 +87,18 @@ This repository contains a comprehensive guide to various aspects of machine lea
 - Model Serving
 - Deployment Platforms and Tools
 
+
+
+Supervised Learning Algorithms | Unsupervised Learning Algorithms | Deep Learning Algorithms | Model Evaluation and Validation | Feature Engineering | Hyperparameter Tuning | Ensemble Methods | Transfer Learning | Model Deployment
+-- | -- | -- | -- | -- | -- | -- | -- | --
+Linear Regression | K-Means Clustering | Artificial Neural Networks (ANN) | Train-test split | Feature selection | Grid Search | Bagging (Bootstrap Aggregating) | Feature Extraction | Model Serialization
+Logistic Regression | Hierarchical Clustering | Convolutional Neural Networks (CNN) | Cross-validation | Feature extraction | Random Search | Random Forest | Fine-Tuning | Model Serving
+Decision Trees | DBSCAN | Recurrent Neural Networks (RNN) | Confusion matrix | Feature scaling | Bayesian Optimization | Boosting | Domain Adaptation | Deployment Platforms and Tools
+Random Forests | Principal Component Analysis (PCA) | Long Short-Term Memory (LSTM) Networks | Accuracy, precision, recall, F1 score | One-hot encoding | Genetic Algorithms | AdaBoost (Adaptive Boosting) |   |  
+Support Vector Machines | Independent Component Analysis (ICA) | Transformers | ROC curve and AUC | Handling missing data | Hyperband | Gradient Boosting Machines (GBMs) |   |  
+K-Nearest Neighbors | t-Distributed Stochastic Neighbor Embedding (t-SNE) | Autoencoders | R-squared, mean squared error, mean absolute error | Handling imbalanced data | Automated Machine Learning (AutoML) | Stacking |   |  
+Naive Bayes |   | Generative Adversarial Networks (GAN)
+
+
+
 The guide is presented in Markdown format, making it easy to read, navigate, and reference. Whether you're a beginner looking to learn about various machine learning algorithms and techniques or an experienced practitioner looking to brush up on the latest best practices, this repository is a valuable resource for anyone interested in machine learning.
