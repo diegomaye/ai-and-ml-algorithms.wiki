@@ -19,86 +19,14 @@ This repository contains a comprehensive guide to various aspects of machine lea
 8. [Transfer Learning](#transfer-learning)
 9. [Model Deployment](#model-deployment)
 
-### Supervised Learning Algorithms
-- Linear Regression
-- Logistic Regression
-- Decision Trees
-- Random Forests
-- Support Vector Machines
-- K-Nearest Neighbors
-- Naive Bayes
-
-### Unsupervised Learning Algorithms
-- K-Means Clustering
-- Hierarchical Clustering
-- DBSCAN
-- Principal Component Analysis (PCA)
-- Independent Component Analysis (ICA)
-- t-Distributed Stochastic Neighbor Embedding (t-SNE)
-
-### Deep Learning Algorithms
-- Artificial Neural Networks (ANN)
-- Convolutional Neural Networks (CNN)
-- Recurrent Neural Networks (RNN)
-- Long Short-Term Memory (LSTM) Networks
-- Transformers
-- Autoencoders
-- Generative Adversarial Networks (GAN)
-
-### Model Evaluation and Validation
-- Train-test split
-- Cross-validation
-- Confusion matrix
-- Accuracy, precision, recall, F1 score
-- ROC curve and AUC
-- R-squared, mean squared error, mean absolute error
-
-### Feature Engineering
-- Feature selection
-- Feature extraction
-- Feature scaling
-- One-hot encoding
-- Handling missing data
-- Handling imbalanced data
-
-### Hyperparameter Tuning
-- Grid Search
-- Random Search
-- Bayesian Optimization
-- Genetic Algorithms
-- Hyperband
-- Automated Machine Learning (AutoML)
-
-### Ensemble Methods
-- Bagging (Bootstrap Aggregating)
-- Random Forest
-- Boosting
-- AdaBoost (Adaptive Boosting)
-- Gradient Boosting Machines (GBMs)
-- Stacking
-
-### Transfer Learning
-- Feature Extraction
-- Fine-Tuning
-- Domain Adaptation
-
-### Model Deployment
-- Model Serialization
-- Model Serving
-- Deployment Platforms and Tools
-
-
-
-Supervised Learning Algorithms | Unsupervised Learning Algorithms | Deep Learning Algorithms | Model Evaluation and Validation | Feature Engineering | Hyperparameter Tuning | Ensemble Methods | Transfer Learning | Model Deployment
--- | -- | -- | -- | -- | -- | -- | -- | --
-Linear Regression | K-Means Clustering | Artificial Neural Networks (ANN) | Train-test split | Feature selection | Grid Search | Bagging (Bootstrap Aggregating) | Feature Extraction | Model Serialization
-Logistic Regression | Hierarchical Clustering | Convolutional Neural Networks (CNN) | Cross-validation | Feature extraction | Random Search | Random Forest | Fine-Tuning | Model Serving
-Decision Trees | DBSCAN | Recurrent Neural Networks (RNN) | Confusion matrix | Feature scaling | Bayesian Optimization | Boosting | Domain Adaptation | Deployment Platforms and Tools
-Random Forests | Principal Component Analysis (PCA) | Long Short-Term Memory (LSTM) Networks | Accuracy, precision, recall, F1 score | One-hot encoding | Genetic Algorithms | AdaBoost (Adaptive Boosting) |   |  
-Support Vector Machines | Independent Component Analysis (ICA) | Transformers | ROC curve and AUC | Handling missing data | Hyperband | Gradient Boosting Machines (GBMs) |   |  
-K-Nearest Neighbors | t-Distributed Stochastic Neighbor Embedding (t-SNE) | Autoencoders | R-squared, mean squared error, mean absolute error | Handling imbalanced data | Automated Machine Learning (AutoML) | Stacking |   |  
-Naive Bayes |   | Generative Adversarial Networks (GAN)
-
-
+| Supervised Learning Algorithms | Unsupervised Learning Algorithms | Deep Learning Algorithms |
+| ------------------------------ | -------------------------------- | ----------------------- |
+| Linear Regression              | K-Means Clustering              | Artificial Neural Networks (ANN) |
+| Logistic Regression            | Hierarchical Clustering         | Convolutional Neural Networks (CNN) |
+| Decision Trees                 | DBSCAN                          | Recurrent Neural Networks (RNN) |
+| Random Forests                 | Principal Component Analysis (PCA) | Long Short-Term Memory (LSTM) Networks |
+| Support Vector Machines        | Independent Component Analysis (ICA) | Transformers |
+| K-Nearest Neighbors            | t-Distributed Stochastic Neighbor Embedding (t-SNE) | Autoencoders |
+| Naive Bayes                    |                                  | Generative Adversarial Networks (GAN) |
 
 The guide is presented in Markdown format, making it easy to read, navigate, and reference. Whether you're a beginner looking to learn about various machine learning algorithms and techniques or an experienced practitioner looking to brush up on the latest best practices, this repository is a valuable resource for anyone interested in machine learning.
