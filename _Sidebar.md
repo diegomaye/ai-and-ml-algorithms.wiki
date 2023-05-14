@@ -1,4 +1,4 @@
-### Supervised Learning Algorithms
+### [Supervised Learning](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning)
 - [Linear Regression](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#linear-regression)
 - [Logistic Regression](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#logistic-regression)
 - [Decision Trees](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#decision-trees)
