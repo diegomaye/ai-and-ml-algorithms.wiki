@@ -7,7 +7,7 @@
 - [K-Nearest Neighbors](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#k-nearest-neighbors)
 - [Naive Bayes](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Supervised-Learning#naive-bayes)
 
-### Unsupervised Learning Algorithms
+### [Unsupervised Learning](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning)
 - [K-Means Clustering](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#k-means-clustering)
 - [Hierarchical Clustering](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#hierarchical-clustering)
 - [DBSCAN](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#dbscan)
@@ -15,7 +15,7 @@
 - [Independent Component Analysis (ICA)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#independent-component-analysis-ica)
 - [t-Distributed Stochastic Neighbor Embedding (t-SNE)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Unsupervised-Learning#t-distributed-stochastic-neighbor-embedding-t-sne)
 
-### Deep Learning Algorithms
+### [Deep Learning](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning)
 - [Artificial Neural Networks (ANN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#artificial-neural-networks-ann)
 - [Convolutional Neural Networks (CNN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#convolutional-neural-networks-cnn)
 - [Recurrent Neural Networks (RNN)](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Deep-Learning#recurrent-neural-networks-rnn)
