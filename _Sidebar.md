@@ -40,7 +40,7 @@
 - [Handling missing data](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Feature-Engineering#handling-missing-data)
 - [Handling imbalanced data](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Feature-Engineering#handling-imbalanced-data)
 
-### [Hyperparameter Tuning](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Feature-Engineering)
+### [Hyperparameter Tuning](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Hyperparameter-Tuning)
 - [Grid Search](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Hyperparameter-Tuning#grid-search)
 - [Random Search](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Hyperparameter-Tuning#random-search)
 - [Bayesian Optimization](https://github.com/diegomaye/ai-and-ml-algorithms/wiki/Hyperparameter-Tuning#bayesian-optimization)
