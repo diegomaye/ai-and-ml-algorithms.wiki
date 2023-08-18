@@ -1,12 +1,12 @@
 Hyperparameter tuning is the process of selecting the best set of hyperparameters for a machine learning model. Hyperparameters are parameters that are not learned during training but are set beforehand and have a direct impact on model performance. The following are some common techniques used in hyperparameter tuning
 
-### Grid Search vs Random Search
+## Grid Search vs Random Search
 
 In the realm of machine learning and deep learning, hyperparameter tuning plays a pivotal role in enhancing the performance of models. Two popular approaches to tackle this challenge are Grid Search and Random Search. But which one should you choose? Here's a comparison to help you decide.
 
 ![gridandrandomsearch](https://github.com/diegomaye/ai-and-ml-algorithms/assets/1084712/caea5032-7619-47fe-8508-7294540fab2b)
 
-## Grid Search
+### Grid Search
 
 **Definition:**  
 Grid Search is a comprehensive search method that explores all possible combinations of hyperparameter values within a predefined range.
@@ -24,7 +24,7 @@ For each combination of hyperparameters, Grid Search trains and evaluates the mo
   
 2. **Efficiency Concerns**: In some scenarios, many of the combinations might be irrelevant or redundant, leading to unnecessary computations.
 
-## Random Search
+### ## Random Search
 
 **Definition:**  
 Random Search is a stochastic search method that samples random combinations of hyperparameter values within a predefined range.
@@ -42,7 +42,7 @@ For each randomly sampled combination, the model is trained and evaluated. The c
   
 2. **Possibility of Missing the Best Combination**: There's no guarantee that Random Search will sample the absolute best combination of hyperparameters, especially if the search space is vast.
 
-## Conclusion
+### Then
 
 Both Grid Search and Random Search have their strengths and weaknesses. The choice between them often depends on the specific requirements of the project and the resources available.
 
