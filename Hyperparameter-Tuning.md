@@ -24,7 +24,7 @@ For each combination of hyperparameters, Grid Search trains and evaluates the mo
   
 2. **Efficiency Concerns**: In some scenarios, many of the combinations might be irrelevant or redundant, leading to unnecessary computations.
 
-### ## Random Search
+### Random Search
 
 **Definition:**  
 Random Search is a stochastic search method that samples random combinations of hyperparameter values within a predefined range.
@@ -51,10 +51,10 @@ Both Grid Search and Random Search have their strengths and weaknesses. The choi
 
 It's also worth noting that in practice, many researchers and practitioners use a combination of both methods or turn to more advanced methods like Bayesian optimization for hyperparameter tuning. Whatever method you choose, it's essential to keep in mind the trade-offs and ensure that it aligns with your project's goals and constraints.
 
-### Bayesian Optimization
+## Bayesian Optimization
 Bayesian optimization is an advanced search method that uses a probabilistic model to guide the search for optimal hyperparameter values. It balances exploration (sampling new regions in the hyperparameter space) and exploitation (sampling regions with high expected performance). Bayesian optimization can be more efficient than grid search and random search, as it leverages prior information to make more informed decisions about which hyperparameter combinations to evaluate.
 
-### Genetic Algorithms
+## Genetic Algorithms
 Genetic algorithms are a population-based search method inspired by the process of natural selection. They start with an initial population of hyperparameter combinations, evaluate their performance, and iteratively evolve the population by applying genetic operators like selection, crossover, and mutation. Genetic algorithms can explore the hyperparameter space more efficiently than grid search and random search, as they maintain a diverse population and learn from the best-performing combinations.
 
 ### Hyperband
