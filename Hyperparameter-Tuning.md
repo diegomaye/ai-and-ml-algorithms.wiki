@@ -8,7 +8,6 @@ In the realm of machine learning and deep learning, hyperparameter tuning plays 
 
 ### Grid Search
 
-**Definition:**  
 Grid Search is a comprehensive search method that explores all possible combinations of hyperparameter values within a predefined range.
 
 **Mechanism:**  
@@ -26,7 +25,6 @@ For each combination of hyperparameters, Grid Search trains and evaluates the mo
 
 ### Random Search
 
-**Definition:**  
 Random Search is a stochastic search method that samples random combinations of hyperparameter values within a predefined range.
 
 **Mechanism:**  
